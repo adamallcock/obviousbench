@@ -16,6 +16,20 @@ release_panel:
   model_setting_key: longcat-longcat-2-0:c2c9a9124a80d3f4
   profile: v0_2_public_aggregate
   reasoning_effort: enabled
+- label: Meituan LongCat 2.5 disabled
+  inspect_model: longcat/LongCat-2.5
+  provider_model: LongCat-2.5
+  model_entry_id: manual-20261129-longcat-2-5-disabled
+  model_setting_key: longcat-longcat-2-5:59425fdc94b23a9a
+  profile: v0_2_public_aggregate
+  reasoning_effort: disabled
+- label: Meituan LongCat 2.5 enabled
+  inspect_model: longcat/LongCat-2.5
+  provider_model: LongCat-2.5
+  model_entry_id: manual-20261129-longcat-2-5-enabled
+  model_setting_key: longcat-longcat-2-5:113f97a1841429a3
+  profile: v0_2_public_aggregate
+  reasoning_effort: enabled
 - label: 'AI21: Jamba Large 1.7'
   inspect_model: openrouter/ai21/jamba-large-1.7
   provider_model: ai21/jamba-large-1.7
@@ -203,6 +217,41 @@ release_panel:
   provider_model: anthropic/claude-fable-5-1
   model_entry_id: manual-20260830-anthropic-claude-fable-5-1-max
   model_setting_key: anthropic-fallback-claude-fable-5-1:0614bf076394e961
+  profile: v0_2_public_aggregate
+  reasoning_effort: max
+- label: Anthropic Claude Fable 5.2 low
+  inspect_model: anthropic/claude-fable-5-2
+  provider_model: anthropic/claude-fable-5-2
+  model_entry_id: manual-20261129-anthropic-claude-fable-5-2-low
+  model_setting_key: anthropic-claude-fable-5-2:dfc8f24d5b56fd3e
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Anthropic Claude Fable 5.2 medium
+  inspect_model: anthropic/claude-fable-5-2
+  provider_model: anthropic/claude-fable-5-2
+  model_entry_id: manual-20261129-anthropic-claude-fable-5-2-medium
+  model_setting_key: anthropic-claude-fable-5-2:618eed0b545b4f38
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: Anthropic Claude Fable 5.2 high
+  inspect_model: anthropic/claude-fable-5-2
+  provider_model: anthropic/claude-fable-5-2
+  model_entry_id: manual-20261129-anthropic-claude-fable-5-2-high
+  model_setting_key: anthropic-claude-fable-5-2:b06639b2017327df
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Anthropic Claude Fable 5.2 xhigh
+  inspect_model: anthropic/claude-fable-5-2
+  provider_model: anthropic/claude-fable-5-2
+  model_entry_id: manual-20261129-anthropic-claude-fable-5-2-xhigh
+  model_setting_key: anthropic-claude-fable-5-2:3428045fe4310708
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
+- label: Anthropic Claude Fable 5.2 max
+  inspect_model: anthropic/claude-fable-5-2
+  provider_model: anthropic/claude-fable-5-2
+  model_entry_id: manual-20261129-anthropic-claude-fable-5-2-max
+  model_setting_key: anthropic-claude-fable-5-2:55ca3b8e2b4274fe
   profile: v0_2_public_aggregate
   reasoning_effort: max
 - label: Anthropic Claude Haiku 4.5
@@ -688,6 +737,62 @@ release_panel:
   model_setting_key: openrouter-baidu-ernie-4-5-vl-424b-a47b:4381dbe9f58cdd95
   profile: v0_2_public_aggregate
   reasoning_effort: Default
+- label: ERNIE 5.5 Flash Preview none (OpenRouter via Baidu)
+  inspect_model: openrouter/baidu/ernie-5.5-flash-preview:free
+  provider_model: baidu/ernie-5.5-flash-preview:free
+  model_entry_id: manual-20261130-openrouter-ernie-5-5-flash-preview-free-none
+  model_setting_key: openrouter-baidu-ernie-5-5-flash-preview-free:3aedc627b35343c9
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: ERNIE 5.5 Flash Preview low (OpenRouter via Baidu)
+  inspect_model: openrouter/baidu/ernie-5.5-flash-preview:free
+  provider_model: baidu/ernie-5.5-flash-preview:free
+  model_entry_id: manual-20261130-openrouter-ernie-5-5-flash-preview-free-low
+  model_setting_key: openrouter-baidu-ernie-5-5-flash-preview-free:f0e1643677f2e9db
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: ERNIE 5.5 Flash Preview medium (OpenRouter via Baidu)
+  inspect_model: openrouter/baidu/ernie-5.5-flash-preview:free
+  provider_model: baidu/ernie-5.5-flash-preview:free
+  model_entry_id: manual-20261130-openrouter-ernie-5-5-flash-preview-free-medium
+  model_setting_key: openrouter-baidu-ernie-5-5-flash-preview-free:f5ea1512dfb65725
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: ERNIE 5.5 Flash Preview high (OpenRouter via Baidu)
+  inspect_model: openrouter/baidu/ernie-5.5-flash-preview:free
+  provider_model: baidu/ernie-5.5-flash-preview:free
+  model_entry_id: manual-20261130-openrouter-ernie-5-5-flash-preview-free-high
+  model_setting_key: openrouter-baidu-ernie-5-5-flash-preview-free:8060cf50c87bc6c3
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: ERNIE Light DT 1.0 Intl none (OpenRouter via Baidu)
+  inspect_model: openrouter/baidu/ernie-light-dt-1.0-intl
+  provider_model: baidu/ernie-light-dt-1.0-intl
+  model_entry_id: manual-20261130-openrouter-ernie-light-dt-1-0-intl-none
+  model_setting_key: openrouter-baidu-ernie-light-dt-1-0-intl:a201604f3dd6992b
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: ERNIE Light DT 1.0 Intl low (OpenRouter via Baidu)
+  inspect_model: openrouter/baidu/ernie-light-dt-1.0-intl
+  provider_model: baidu/ernie-light-dt-1.0-intl
+  model_entry_id: manual-20261130-openrouter-ernie-light-dt-1-0-intl-low
+  model_setting_key: openrouter-baidu-ernie-light-dt-1-0-intl:dc25fbf27c928530
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: ERNIE Light DT 1.0 Intl high (OpenRouter via Baidu)
+  inspect_model: openrouter/baidu/ernie-light-dt-1.0-intl
+  provider_model: baidu/ernie-light-dt-1.0-intl
+  model_entry_id: manual-20261130-openrouter-ernie-light-dt-1-0-intl-high
+  model_setting_key: openrouter-baidu-ernie-light-dt-1-0-intl:363ed360602e7dcb
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: ERNIE Light DT 1.0 Intl max (OpenRouter via Baidu)
+  inspect_model: openrouter/baidu/ernie-light-dt-1.0-intl
+  provider_model: baidu/ernie-light-dt-1.0-intl
+  model_entry_id: manual-20261130-openrouter-ernie-light-dt-1-0-intl-max
+  model_setting_key: openrouter-baidu-ernie-light-dt-1-0-intl:a2c7964fa594b06b
+  profile: v0_2_public_aggregate
+  reasoning_effort: max
 - label: 'ByteDance Seed: Seed 1.6'
   inspect_model: openrouter/bytedance-seed/seed-1.6
   provider_model: bytedance-seed/seed-1.6
@@ -891,11 +996,25 @@ release_panel:
   model_setting_key: deepseek-deepseek-flash:eb24485bfc7f6e62
   profile: v0_2_public_aggregate
   reasoning_effort: minimal
+- label: DeepSeek V4.1 Flash 1017 disabled
+  inspect_model: deepseek/deepseek-flash
+  provider_model: deepseek-flash
+  model_entry_id: manual-20261129-deepseek-flash-disabled
+  model_setting_key: deepseek-deepseek-flash:b309bffd9a95ced6
+  profile: v0_2_public_aggregate
+  reasoning_effort: disabled
 - label: DeepSeek V4.1 Flash low
   inspect_model: deepseek/deepseek-flash
   provider_model: deepseek-flash
   model_entry_id: manual-20260910-deepseek-flash-low
   model_setting_key: deepseek-deepseek-flash:b063af6bb9807885
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: DeepSeek V4.1 Flash 1017 low
+  inspect_model: deepseek/deepseek-flash
+  provider_model: deepseek-flash
+  model_entry_id: manual-20261129-deepseek-flash-low
+  model_setting_key: deepseek-deepseek-flash:a2030ace3f31856b
   profile: v0_2_public_aggregate
   reasoning_effort: low
 - label: DeepSeek V4.1 Flash high
@@ -905,11 +1024,25 @@ release_panel:
   model_setting_key: deepseek-deepseek-flash:d38865f1c45be38b
   profile: v0_2_public_aggregate
   reasoning_effort: high
+- label: DeepSeek V4.1 Flash 1017 high
+  inspect_model: deepseek/deepseek-flash
+  provider_model: deepseek-flash
+  model_entry_id: manual-20261129-deepseek-flash-high
+  model_setting_key: deepseek-deepseek-flash:2fda1e103f3d7977
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
 - label: DeepSeek V4.1 Flash max
   inspect_model: deepseek/deepseek-flash
   provider_model: deepseek-flash
   model_entry_id: manual-20260910-deepseek-flash-max
   model_setting_key: deepseek-deepseek-flash:6aa12d2eae41b4c3
+  profile: v0_2_public_aggregate
+  reasoning_effort: max
+- label: DeepSeek V4.1 Flash 1017 max
+  inspect_model: deepseek/deepseek-flash
+  provider_model: deepseek-flash
+  model_entry_id: manual-20261129-deepseek-flash-max
+  model_setting_key: deepseek-deepseek-flash:c0b4462cd16d6171
   profile: v0_2_public_aggregate
   reasoning_effort: max
 - label: DeepSeek V4.1 Flash adaptive
@@ -1038,6 +1171,20 @@ release_panel:
   model_setting_key: mistral-direct-devstral-2512:0ead5070fb764119
   profile: v0_2_public_aggregate
   reasoning_effort: Default
+- label: Elorian Glimpse none (OpenRouter via Together)
+  inspect_model: openrouter/elorian/glimpse
+  provider_model: elorian/glimpse
+  model_entry_id: manual-20261130-openrouter-glimpse-none
+  model_setting_key: openrouter-elorian-glimpse:25175fb5d329a0bf
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: Elorian Glimpse default (OpenRouter via Together)
+  inspect_model: openrouter/elorian/glimpse
+  provider_model: elorian/glimpse
+  model_entry_id: manual-20261130-openrouter-glimpse-default
+  model_setting_key: openrouter-elorian-glimpse:ce8d437f3fbbecac
+  profile: v0_2_public_aggregate
+  reasoning_effort: Default
 - label: 'Fireworks: Ember-1 none (reasoning disabled)'
   inspect_model: openrouter/fireworks/ember-1
   provider_model: fireworks/ember-1
@@ -1164,6 +1311,104 @@ release_panel:
   model_setting_key: gemini-flex-gemini-3-8-flash:5165665a0c518045
   profile: v0_2_public_aggregate
   reasoning_effort: high
+- label: Gemini 4 Argon low
+  inspect_model: gemini-flex/gemini-4-argon
+  provider_model: gemini-4-argon
+  model_entry_id: manual-20261129-gemini-4-argon-low
+  model_setting_key: gemini-flex-gemini-4-argon:49354d7cc95d7d23
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Gemini 4 Argon medium
+  inspect_model: gemini-flex/gemini-4-argon
+  provider_model: gemini-4-argon
+  model_entry_id: manual-20261129-gemini-4-argon-medium
+  model_setting_key: gemini-flex-gemini-4-argon:0583a9901541eb58
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: Gemini 4 Argon high
+  inspect_model: gemini-flex/gemini-4-argon
+  provider_model: gemini-4-argon
+  model_entry_id: manual-20261129-gemini-4-argon-high
+  model_setting_key: gemini-flex-gemini-4-argon:bc977426fffde1b8
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Gemini 4 Carbon low
+  inspect_model: gemini-flex/gemini-4-carbon
+  provider_model: gemini-4-carbon
+  model_entry_id: manual-20261129-gemini-4-carbon-low
+  model_setting_key: gemini-flex-gemini-4-carbon:6d23892095975908
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Gemini 4 Carbon medium
+  inspect_model: gemini-flex/gemini-4-carbon
+  provider_model: gemini-4-carbon
+  model_entry_id: manual-20261129-gemini-4-carbon-medium
+  model_setting_key: gemini-flex-gemini-4-carbon:ba9a3bc9f904f859
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: Gemini 4 Carbon high
+  inspect_model: gemini-flex/gemini-4-carbon
+  provider_model: gemini-4-carbon
+  model_entry_id: manual-20261129-gemini-4-carbon-high
+  model_setting_key: gemini-flex-gemini-4-carbon:a9d2edc11c9a240e
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Gemini 4 Hydrogen low
+  inspect_model: gemini-flex/gemini-4-hydrogen
+  provider_model: gemini-4-hydrogen
+  model_entry_id: manual-20261129-gemini-4-hydrogen-low
+  model_setting_key: gemini-flex-gemini-4-hydrogen:c7ceb110c1f56ed1
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Gemini 4 Hydrogen medium
+  inspect_model: gemini-flex/gemini-4-hydrogen
+  provider_model: gemini-4-hydrogen
+  model_entry_id: manual-20261129-gemini-4-hydrogen-medium
+  model_setting_key: gemini-flex-gemini-4-hydrogen:c7be65cdb00b374c
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: Gemini 4 Hydrogen high
+  inspect_model: gemini-flex/gemini-4-hydrogen
+  provider_model: gemini-4-hydrogen
+  model_entry_id: manual-20261129-gemini-4-hydrogen-high
+  model_setting_key: gemini-flex-gemini-4-hydrogen:c6955166d42e7bf3
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Gemini 4 Hydrogen xhigh
+  inspect_model: gemini-flex/gemini-4-hydrogen
+  provider_model: gemini-4-hydrogen
+  model_entry_id: manual-20261129-gemini-4-hydrogen-xhigh
+  model_setting_key: gemini-flex-gemini-4-hydrogen:52dd6ad40afdf00c
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
+- label: Gemini 4 Neon low
+  inspect_model: gemini-flex/gemini-4-neon
+  provider_model: gemini-4-neon
+  model_entry_id: manual-20261129-gemini-4-neon-low
+  model_setting_key: gemini-flex-gemini-4-neon:199fb8ba9a198c3c
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Gemini 4 Neon medium
+  inspect_model: gemini-flex/gemini-4-neon
+  provider_model: gemini-4-neon
+  model_entry_id: manual-20261129-gemini-4-neon-medium
+  model_setting_key: gemini-flex-gemini-4-neon:868399e9ae014f02
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: Gemini 4 Neon high
+  inspect_model: gemini-flex/gemini-4-neon
+  provider_model: gemini-4-neon
+  model_entry_id: manual-20261129-gemini-4-neon-high
+  model_setting_key: gemini-flex-gemini-4-neon:ae6ef60cd6cf44c4
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Gemini 4 Neon xhigh
+  inspect_model: gemini-flex/gemini-4-neon
+  provider_model: gemini-4-neon
+  model_entry_id: manual-20261129-gemini-4-neon-xhigh
+  model_setting_key: gemini-flex-gemini-4-neon:20fd9986fc0a8196
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
 - label: Z.AI GLM-5.2 none
   inspect_model: zai/glm-5.2
   provider_model: glm-5.2
@@ -1766,6 +2011,34 @@ release_panel:
   model_setting_key: openrouter-inclusionai-ling-3-0-flash-free:14c921c8b91ba273
   profile: v0_2_public_aggregate
   reasoning_effort: Default
+- label: Ling 3.2 Flash none (OpenRouter via Ant Digital)
+  inspect_model: openrouter/inclusionai/ling-3.2-flash
+  provider_model: inclusionai/ling-3.2-flash
+  model_entry_id: manual-20261130-openrouter-ling-3-2-flash-none
+  model_setting_key: openrouter-inclusionai-ling-3-2-flash:7bfe3a400507caff
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: Ling 3.2 Flash default (OpenRouter via Ant Digital)
+  inspect_model: openrouter/inclusionai/ling-3.2-flash
+  provider_model: inclusionai/ling-3.2-flash
+  model_entry_id: manual-20261130-openrouter-ling-3-2-flash-default
+  model_setting_key: openrouter-inclusionai-ling-3-2-flash:49160ec326667aa1
+  profile: v0_2_public_aggregate
+  reasoning_effort: Default
+- label: LingSante 3.1 Air VL none (OpenRouter via DeepInfra)
+  inspect_model: openrouter/inclusionai/lingsante-3.1-air-vl
+  provider_model: inclusionai/lingsante-3.1-air-vl
+  model_entry_id: manual-20261130-openrouter-lingsante-3-1-air-vl-none
+  model_setting_key: openrouter-inclusionai-lingsante-3-1-air-vl:e953fd1e85c8644d
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: LingSante 3.1 Air VL default (OpenRouter via DeepInfra)
+  inspect_model: openrouter/inclusionai/lingsante-3.1-air-vl
+  provider_model: inclusionai/lingsante-3.1-air-vl
+  model_entry_id: manual-20261130-openrouter-lingsante-3-1-air-vl-default
+  model_setting_key: openrouter-inclusionai-lingsante-3-1-air-vl:7cd564315b7d975d
+  profile: v0_2_public_aggregate
+  reasoning_effort: Default
 - label: 'inclusionAI: Ring-2.6-1T'
   inspect_model: openrouter/inclusionai/ring-2.6-1t
   provider_model: inclusionai/ring-2.6-1t
@@ -1787,6 +2060,41 @@ release_panel:
   model_setting_key: openrouter-inclusionai-ring-2-6-1t:c5211c99d7aac296
   profile: v0_2_public_aggregate
   reasoning_effort: xhigh
+- label: Moonshot Kimi K3.1 Pro low
+  inspect_model: kimi/kimi-k3.1-pro
+  provider_model: kimi-k3.1-pro
+  model_entry_id: manual-20261129-kimi-k3-1-pro-low
+  model_setting_key: kimi-kimi-k3-1-pro:6f7f4f5cb5a716d7
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Moonshot Kimi K3.1 Pro high
+  inspect_model: kimi/kimi-k3.1-pro
+  provider_model: kimi-k3.1-pro
+  model_entry_id: manual-20261129-kimi-k3-1-pro-high
+  model_setting_key: kimi-kimi-k3-1-pro:47c2466e6da1ff56
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Moonshot Kimi K3.1 Pro max
+  inspect_model: kimi/kimi-k3.1-pro
+  provider_model: kimi-k3.1-pro
+  model_entry_id: manual-20261129-kimi-k3-1-pro-max
+  model_setting_key: kimi-kimi-k3-1-pro:51443ef9450904c1
+  profile: v0_2_public_aggregate
+  reasoning_effort: max
+- label: KT Mi:dm K 3.0 Pro none (OpenRouter via KT)
+  inspect_model: openrouter/kt/midm-k-3.0-pro
+  provider_model: kt/midm-k-3.0-pro
+  model_entry_id: manual-20261130-openrouter-midm-k-3-0-pro-none
+  model_setting_key: openrouter-kt-midm-k-3-0-pro:d4cd009874f33bd5
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: KT Mi:dm K 3.0 Pro default (OpenRouter via KT)
+  inspect_model: openrouter/kt/midm-k-3.0-pro
+  provider_model: kt/midm-k-3.0-pro
+  model_entry_id: manual-20261130-openrouter-midm-k-3-0-pro-default
+  model_setting_key: openrouter-kt-midm-k-3-0-pro:82312d784d2626a2
+  profile: v0_2_public_aggregate
+  reasoning_effort: Default
 - label: 'Kwaipilot: KAT-Coder-Air V2.5'
   inspect_model: openrouter/kwaipilot/kat-coder-air-v2.5
   provider_model: kwaipilot/kat-coder-air-v2.5
@@ -1806,6 +2114,20 @@ release_panel:
   provider_model: kwaipilot/kat-coder-pro-v2.5
   model_entry_id: openrouter-requested-2026-07-21-kwaipilot-kat-coder-pro-v2-5
   model_setting_key: openrouter-kwaipilot-kat-coder-pro-v2-5:d7a91032696c9eb6
+  profile: v0_2_public_aggregate
+  reasoning_effort: Default
+- label: Liquid LFM 2.5 24B-A2B default (OpenRouter via Liquid)
+  inspect_model: openrouter/liquid/lfm-2.5-24b-a2b
+  provider_model: liquid/lfm-2.5-24b-a2b
+  model_entry_id: manual-20261130-openrouter-lfm-2-5-24b-a2b-default
+  model_setting_key: openrouter-liquid-lfm-2-5-24b-a2b:198a8865a4249c41
+  profile: v0_2_public_aggregate
+  reasoning_effort: Default
+- label: Liquid LFM 3 1.7B default (OpenRouter via Liquid)
+  inspect_model: openrouter/liquid/lfm-3-1.7b
+  provider_model: liquid/lfm-3-1.7b
+  model_entry_id: manual-20261130-openrouter-lfm-3-1-7b-default
+  model_setting_key: openrouter-liquid-lfm-3-1-7b:eb16f614448dd21a
   profile: v0_2_public_aggregate
   reasoning_effort: Default
 - label: 'Meta: Llama 3 70B Instruct'
@@ -2004,6 +2326,34 @@ release_panel:
   model_setting_key: meta-muse-spark-1-3:9140c1e48baa3919
   profile: v0_2_public_aggregate
   reasoning_effort: xhigh
+- label: Meta Muse Spark Open low (OpenRouter via Together)
+  inspect_model: openrouter/meta/muse-spark-open
+  provider_model: meta/muse-spark-open
+  model_entry_id: manual-20261130-openrouter-muse-spark-open-low
+  model_setting_key: openrouter-meta-muse-spark-open:247ca830a43df744
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Meta Muse Spark Open medium (OpenRouter via Together)
+  inspect_model: openrouter/meta/muse-spark-open
+  provider_model: meta/muse-spark-open
+  model_entry_id: manual-20261130-openrouter-muse-spark-open-medium
+  model_setting_key: openrouter-meta-muse-spark-open:a3f9efc91af009fd
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: Meta Muse Spark Open high (OpenRouter via Together)
+  inspect_model: openrouter/meta/muse-spark-open
+  provider_model: meta/muse-spark-open
+  model_entry_id: manual-20261130-openrouter-muse-spark-open-high
+  model_setting_key: openrouter-meta-muse-spark-open:405e5dd47151a1cc
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Meta Muse Spark Open xhigh (OpenRouter via Together)
+  inspect_model: openrouter/meta/muse-spark-open
+  provider_model: meta/muse-spark-open
+  model_entry_id: manual-20261130-openrouter-muse-spark-open-xhigh
+  model_setting_key: openrouter-meta-muse-spark-open:98457640ff7bc070
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
 - label: 'Microsoft: Phi 4'
   inspect_model: openrouter/microsoft/phi-4
   provider_model: microsoft/phi-4
@@ -2060,6 +2410,62 @@ release_panel:
   model_setting_key: openrouter-minimax-minimax-m3:233665e8d3ca2853
   profile: v0_2_public_aggregate
   reasoning_effort: Default
+- label: MiniMax M3.1 Flash low (OpenRouter via Fireworks)
+  inspect_model: openrouter/minimax/minimax-m3.1-flash
+  provider_model: minimax/minimax-m3.1-flash
+  model_entry_id: manual-20261130-openrouter-minimax-m3-1-flash-low
+  model_setting_key: openrouter-minimax-minimax-m3-1-flash:68fe4630e0102b34
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: MiniMax M3.1 Flash medium (OpenRouter via Fireworks)
+  inspect_model: openrouter/minimax/minimax-m3.1-flash
+  provider_model: minimax/minimax-m3.1-flash
+  model_entry_id: manual-20261130-openrouter-minimax-m3-1-flash-medium
+  model_setting_key: openrouter-minimax-minimax-m3-1-flash:acfb44d121ae5863
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: MiniMax M3.1 Flash high (OpenRouter via Fireworks)
+  inspect_model: openrouter/minimax/minimax-m3.1-flash
+  provider_model: minimax/minimax-m3.1-flash
+  model_entry_id: manual-20261130-openrouter-minimax-m3-1-flash-high
+  model_setting_key: openrouter-minimax-minimax-m3-1-flash:ae4586856941f7cb
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: MiniMax M3.1 Flash xhigh (OpenRouter via Fireworks)
+  inspect_model: openrouter/minimax/minimax-m3.1-flash
+  provider_model: minimax/minimax-m3.1-flash
+  model_entry_id: manual-20261130-openrouter-minimax-m3-1-flash-xhigh
+  model_setting_key: openrouter-minimax-minimax-m3-1-flash:d68745de776097dd
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
+- label: MiniMax M3.1 Flash max (OpenRouter via Fireworks)
+  inspect_model: openrouter/minimax/minimax-m3.1-flash
+  provider_model: minimax/minimax-m3.1-flash
+  model_entry_id: manual-20261130-openrouter-minimax-m3-1-flash-max
+  model_setting_key: openrouter-minimax-minimax-m3-1-flash:1f2f8499580a1c5a
+  profile: v0_2_public_aggregate
+  reasoning_effort: max
+- label: Mistral Large 4 low
+  inspect_model: mistral-direct/mistral-large-4-0
+  provider_model: mistral-large-4-0
+  model_entry_id: manual-20261129-mistral-large-4-0-low
+  model_setting_key: mistral-direct-mistral-large-4-0:d42aab11cb5f1ccd
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Mistral Large 4 medium
+  inspect_model: mistral-direct/mistral-large-4-0
+  provider_model: mistral-large-4-0
+  model_entry_id: manual-20261129-mistral-large-4-0-medium
+  model_setting_key: mistral-direct-mistral-large-4-0:a15821da1498a423
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: Mistral Large 4 high
+  inspect_model: mistral-direct/mistral-large-4-0
+  provider_model: mistral-large-4-0
+  model_entry_id: manual-20261129-mistral-large-4-0-high
+  model_setting_key: mistral-direct-mistral-large-4-0:7b734f7b2e7151a3
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
 - label: 'Mistral: Codestral 2508'
   inspect_model: openrouter/mistralai/codestral-2508
   provider_model: mistralai/codestral-2508
@@ -2284,6 +2690,104 @@ release_panel:
   model_setting_key: openrouter-morph-morph-v3-large:213798b9d4c53d89
   profile: v0_2_public_aggregate
   reasoning_effort: Default
+- label: Motif 3 none (OpenRouter via KT)
+  inspect_model: openrouter/motif-technologies/motif-3
+  provider_model: motif-technologies/motif-3
+  model_entry_id: manual-20261130-openrouter-motif-3-none
+  model_setting_key: openrouter-motif-technologies-motif-3:d029c819014256ba
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: Motif 3 default (OpenRouter via KT)
+  inspect_model: openrouter/motif-technologies/motif-3
+  provider_model: motif-technologies/motif-3
+  model_entry_id: manual-20261130-openrouter-motif-3-default
+  model_setting_key: openrouter-motif-technologies-motif-3:92acadc2627e4554
+  profile: v0_2_public_aggregate
+  reasoning_effort: Default
+- label: Meta Muse Ember minimal
+  inspect_model: meta/muse-ember-1.0
+  provider_model: muse-ember-1.0
+  model_entry_id: manual-20261129-muse-ember-1-0-minimal
+  model_setting_key: meta-muse-ember-1-0:9fa3884a548fb885
+  profile: v0_2_public_aggregate
+  reasoning_effort: minimal
+- label: Meta Muse Ember low
+  inspect_model: meta/muse-ember-1.0
+  provider_model: muse-ember-1.0
+  model_entry_id: manual-20261129-muse-ember-1-0-low
+  model_setting_key: meta-muse-ember-1-0:2596a0a43c34436a
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Meta Muse Ember medium
+  inspect_model: meta/muse-ember-1.0
+  provider_model: muse-ember-1.0
+  model_entry_id: manual-20261129-muse-ember-1-0-medium
+  model_setting_key: meta-muse-ember-1-0:b91bc3ad84cc7134
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: Meta Muse Ember high
+  inspect_model: meta/muse-ember-1.0
+  provider_model: muse-ember-1.0
+  model_entry_id: manual-20261129-muse-ember-1-0-high
+  model_setting_key: meta-muse-ember-1-0:592f5be39f68d713
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Meta Muse Ember xhigh
+  inspect_model: meta/muse-ember-1.0
+  provider_model: muse-ember-1.0
+  model_entry_id: manual-20261129-muse-ember-1-0-xhigh
+  model_setting_key: meta-muse-ember-1-0:62252e0256ad73a2
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
+- label: Meta Muse Ember max
+  inspect_model: meta/muse-ember-1.0
+  provider_model: muse-ember-1.0
+  model_entry_id: manual-20261129-muse-ember-1-0-max
+  model_setting_key: meta-muse-ember-1-0:3bfb6fab46f0c8af
+  profile: v0_2_public_aggregate
+  reasoning_effort: max
+- label: Meta Muse Wonder minimal
+  inspect_model: meta/muse-wonder-1.0
+  provider_model: muse-wonder-1.0
+  model_entry_id: manual-20261129-muse-wonder-1-0-minimal
+  model_setting_key: meta-muse-wonder-1-0:e142bb6cff1d2203
+  profile: v0_2_public_aggregate
+  reasoning_effort: minimal
+- label: Meta Muse Wonder low
+  inspect_model: meta/muse-wonder-1.0
+  provider_model: muse-wonder-1.0
+  model_entry_id: manual-20261129-muse-wonder-1-0-low
+  model_setting_key: meta-muse-wonder-1-0:aed5a6b0ad9d9aef
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Meta Muse Wonder medium
+  inspect_model: meta/muse-wonder-1.0
+  provider_model: muse-wonder-1.0
+  model_entry_id: manual-20261129-muse-wonder-1-0-medium
+  model_setting_key: meta-muse-wonder-1-0:a048b79a55232f58
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: Meta Muse Wonder high
+  inspect_model: meta/muse-wonder-1.0
+  provider_model: muse-wonder-1.0
+  model_entry_id: manual-20261129-muse-wonder-1-0-high
+  model_setting_key: meta-muse-wonder-1-0:05cc9b4967ab1797
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Meta Muse Wonder xhigh
+  inspect_model: meta/muse-wonder-1.0
+  provider_model: muse-wonder-1.0
+  model_entry_id: manual-20261129-muse-wonder-1-0-xhigh
+  model_setting_key: meta-muse-wonder-1-0:a9240d94eb41b455
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
+- label: Meta Muse Wonder max
+  inspect_model: meta/muse-wonder-1.0
+  provider_model: muse-wonder-1.0
+  model_entry_id: manual-20261129-muse-wonder-1-0-max
+  model_setting_key: meta-muse-wonder-1-0:f4b3017f0541a2a8
+  profile: v0_2_public_aggregate
+  reasoning_effort: max
 - label: 'Nex AGI: Nex-N2-Mini'
   inspect_model: openrouter/nex-agi/nex-n2-mini
   provider_model: nex-agi/nex-n2-mini
@@ -3110,6 +3614,118 @@ release_panel:
   model_setting_key: openai-gpt-6-1-sol:f2d71114ef13150a
   profile: v0_2_public_aggregate
   reasoning_effort: max
+- label: OpenAI GPT-6.1 Terra none
+  inspect_model: openai/gpt-6.1-terra
+  provider_model: openai/gpt-6.1-terra
+  model_entry_id: manual-20261129-openai-gpt-6-1-terra-none
+  model_setting_key: openai-gpt-6-1-terra:fb5bfe3c94850de6
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: OpenAI GPT-6.1 Terra low
+  inspect_model: openai/gpt-6.1-terra
+  provider_model: openai/gpt-6.1-terra
+  model_entry_id: manual-20261129-openai-gpt-6-1-terra-low
+  model_setting_key: openai-gpt-6-1-terra:d5c2a8dcb45ca773
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: OpenAI GPT-6.1 Terra medium
+  inspect_model: openai/gpt-6.1-terra
+  provider_model: openai/gpt-6.1-terra
+  model_entry_id: manual-20261129-openai-gpt-6-1-terra-medium
+  model_setting_key: openai-gpt-6-1-terra:e6e4391e8b3c44a5
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: OpenAI GPT-6.1 Terra high
+  inspect_model: openai/gpt-6.1-terra
+  provider_model: openai/gpt-6.1-terra
+  model_entry_id: manual-20261129-openai-gpt-6-1-terra-high
+  model_setting_key: openai-gpt-6-1-terra:0b8ee28024e3e66a
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: OpenAI GPT-6.1 Terra xhigh
+  inspect_model: openai/gpt-6.1-terra
+  provider_model: openai/gpt-6.1-terra
+  model_entry_id: manual-20261129-openai-gpt-6-1-terra-xhigh
+  model_setting_key: openai-gpt-6-1-terra:3ea609a9faa2d6d0
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
+- label: OpenAI GPT-6.1 Terra max
+  inspect_model: openai/gpt-6.1-terra
+  provider_model: openai/gpt-6.1-terra
+  model_entry_id: manual-20261129-openai-gpt-6-1-terra-max
+  model_setting_key: openai-gpt-6-1-terra:2c6b42cc2bba27a5
+  profile: v0_2_public_aggregate
+  reasoning_effort: max
+- label: OpenAI GPT-6.2 Astra low
+  inspect_model: openai/gpt-6.2-astra
+  provider_model: openai/gpt-6.2-astra
+  model_entry_id: manual-20261129-openai-gpt-6-2-astra-low
+  model_setting_key: openai-gpt-6-2-astra:ecbc5cb3b89db81d
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: OpenAI GPT-6.2 Astra medium
+  inspect_model: openai/gpt-6.2-astra
+  provider_model: openai/gpt-6.2-astra
+  model_entry_id: manual-20261129-openai-gpt-6-2-astra-medium
+  model_setting_key: openai-gpt-6-2-astra:b44b665743a1e264
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: OpenAI GPT-6.2 Astra high
+  inspect_model: openai/gpt-6.2-astra
+  provider_model: openai/gpt-6.2-astra
+  model_entry_id: manual-20261129-openai-gpt-6-2-astra-high
+  model_setting_key: openai-gpt-6-2-astra:5c9b13780056fed4
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: OpenAI GPT-6.2 Astra xhigh
+  inspect_model: openai/gpt-6.2-astra
+  provider_model: openai/gpt-6.2-astra
+  model_entry_id: manual-20261129-openai-gpt-6-2-astra-xhigh
+  model_setting_key: openai-gpt-6-2-astra:f9ee028a374eba35
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
+- label: OpenAI GPT-6.2 Astra max
+  inspect_model: openai/gpt-6.2-astra
+  provider_model: openai/gpt-6.2-astra
+  model_entry_id: manual-20261129-openai-gpt-6-2-astra-max
+  model_setting_key: openai-gpt-6-2-astra:4983291666562194
+  profile: v0_2_public_aggregate
+  reasoning_effort: max
+- label: OpenAI GPT-6.2 Sol low
+  inspect_model: openai/gpt-6.2-sol
+  provider_model: openai/gpt-6.2-sol
+  model_entry_id: manual-20261129-openai-gpt-6-2-sol-low
+  model_setting_key: openai-gpt-6-2-sol:1205f7a4040accb0
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: OpenAI GPT-6.2 Sol medium
+  inspect_model: openai/gpt-6.2-sol
+  provider_model: openai/gpt-6.2-sol
+  model_entry_id: manual-20261129-openai-gpt-6-2-sol-medium
+  model_setting_key: openai-gpt-6-2-sol:2a3fc5c87dc0985b
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: OpenAI GPT-6.2 Sol high
+  inspect_model: openai/gpt-6.2-sol
+  provider_model: openai/gpt-6.2-sol
+  model_entry_id: manual-20261129-openai-gpt-6-2-sol-high
+  model_setting_key: openai-gpt-6-2-sol:2199b0616fe932dd
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: OpenAI GPT-6.2 Sol xhigh
+  inspect_model: openai/gpt-6.2-sol
+  provider_model: openai/gpt-6.2-sol
+  model_entry_id: manual-20261129-openai-gpt-6-2-sol-xhigh
+  model_setting_key: openai-gpt-6-2-sol:26eaa619742c244e
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
+- label: OpenAI GPT-6.2 Sol max
+  inspect_model: openai/gpt-6.2-sol
+  provider_model: openai/gpt-6.2-sol
+  model_entry_id: manual-20261129-openai-gpt-6-2-sol-max
+  model_setting_key: openai-gpt-6-2-sol:18a166cb2475f73b
+  profile: v0_2_public_aggregate
+  reasoning_effort: max
 - label: OpenRouter openai/gpt-oss-120b low
   inspect_model: openrouter/openai/gpt-oss-120b
   provider_model: openai/gpt-oss-120b
@@ -3278,6 +3894,55 @@ release_panel:
   model_setting_key: openrouter-openai-o4-mini-high:2860a29b154f042b
   profile: v0_2_public_aggregate
   reasoning_effort: high
+- label: Particle 1 minimal (OpenRouter via Particle AI)
+  inspect_model: openrouter/particle-ai/particle-1
+  provider_model: particle-ai/particle-1
+  model_entry_id: manual-20261130-openrouter-particle-1-minimal
+  model_setting_key: openrouter-particle-ai-particle-1:5ac538f4f1401928
+  profile: v0_2_public_aggregate
+  reasoning_effort: minimal
+- label: Particle 1 none (OpenRouter via Particle AI)
+  inspect_model: openrouter/particle-ai/particle-1
+  provider_model: particle-ai/particle-1
+  model_entry_id: manual-20261130-openrouter-particle-1-none
+  model_setting_key: openrouter-particle-ai-particle-1:40864f97df6f81cb
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: Particle 1 low (OpenRouter via Particle AI)
+  inspect_model: openrouter/particle-ai/particle-1
+  provider_model: particle-ai/particle-1
+  model_entry_id: manual-20261130-openrouter-particle-1-low
+  model_setting_key: openrouter-particle-ai-particle-1:2be8a47ae05468aa
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Particle 1 medium (OpenRouter via Particle AI)
+  inspect_model: openrouter/particle-ai/particle-1
+  provider_model: particle-ai/particle-1
+  model_entry_id: manual-20261130-openrouter-particle-1-medium
+  model_setting_key: openrouter-particle-ai-particle-1:f42d8f5f7f942195
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: Particle 1 high (OpenRouter via Particle AI)
+  inspect_model: openrouter/particle-ai/particle-1
+  provider_model: particle-ai/particle-1
+  model_entry_id: manual-20261130-openrouter-particle-1-high
+  model_setting_key: openrouter-particle-ai-particle-1:caa3f0d0c3ca69fc
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Particle 1 xhigh (OpenRouter via Particle AI)
+  inspect_model: openrouter/particle-ai/particle-1
+  provider_model: particle-ai/particle-1
+  model_entry_id: manual-20261130-openrouter-particle-1-xhigh
+  model_setting_key: openrouter-particle-ai-particle-1:7fbd37d54ab800c5
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
+- label: Particle 1 max (OpenRouter via Particle AI)
+  inspect_model: openrouter/particle-ai/particle-1
+  provider_model: particle-ai/particle-1
+  model_entry_id: manual-20261130-openrouter-particle-1-max
+  model_setting_key: openrouter-particle-ai-particle-1:107c06d0eca49909
+  profile: v0_2_public_aggregate
+  reasoning_effort: max
 - label: 'Poolside: Laguna M.1'
   inspect_model: openrouter/poolside/laguna-m.1
   provider_model: poolside/laguna-m.1
@@ -3311,6 +3976,20 @@ release_panel:
   provider_model: prism-ml/ternary-bonsai-2-27b
   model_entry_id: manual-20260921-prism-ml-ternary-bonsai-2-27b-provider-default
   model_setting_key: openrouter-prism-ml-ternary-bonsai-2-27b:868261294dcd5d90
+  profile: v0_2_public_aggregate
+  reasoning_effort: Default
+- label: Ternary Bonsai 2 9B none (OpenRouter via Darkbloom)
+  inspect_model: openrouter/prism-ml/ternary-bonsai-2-9b
+  provider_model: prism-ml/ternary-bonsai-2-9b
+  model_entry_id: manual-20261130-openrouter-ternary-bonsai-2-9b-none
+  model_setting_key: openrouter-prism-ml-ternary-bonsai-2-9b:adf6966066d1561a
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: Ternary Bonsai 2 9B default (OpenRouter via Darkbloom)
+  inspect_model: openrouter/prism-ml/ternary-bonsai-2-9b
+  provider_model: prism-ml/ternary-bonsai-2-9b
+  model_entry_id: manual-20261130-openrouter-ternary-bonsai-2-9b-default
+  model_setting_key: openrouter-prism-ml-ternary-bonsai-2-9b:27369f990f80c284
   profile: v0_2_public_aggregate
   reasoning_effort: Default
 - label: Qwen2.5 72B Instruct
@@ -3838,6 +4517,97 @@ release_panel:
   model_setting_key: openrouter-qwen-qwen3-8-omni-flash:3cdc21cbc7727134
   profile: v0_2_public_aggregate
   reasoning_effort: high
+- label: Qwen4-Max none (OpenRouter via Alibaba)
+  inspect_model: openrouter/qwen/qwen4-max
+  provider_model: qwen/qwen4-max
+  model_entry_id: manual-20261130-openrouter-qwen4-max-none
+  model_setting_key: openrouter-qwen-qwen4-max:1fc60f3f855ac3b0
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: Qwen4-Max low (OpenRouter via Alibaba)
+  inspect_model: openrouter/qwen/qwen4-max
+  provider_model: qwen/qwen4-max
+  model_entry_id: manual-20261130-openrouter-qwen4-max-low
+  model_setting_key: openrouter-qwen-qwen4-max:373cf4214c5d1ec5
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Qwen4-Max high (OpenRouter via Alibaba)
+  inspect_model: openrouter/qwen/qwen4-max
+  provider_model: qwen/qwen4-max
+  model_entry_id: manual-20261130-openrouter-qwen4-max-high
+  model_setting_key: openrouter-qwen-qwen4-max:5537935ba3ce0b1c
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Qwen4-Max xhigh (OpenRouter via Alibaba)
+  inspect_model: openrouter/qwen/qwen4-max
+  provider_model: qwen/qwen4-max
+  model_entry_id: manual-20261130-openrouter-qwen4-max-xhigh
+  model_setting_key: openrouter-qwen-qwen4-max:4d68a0ad9f43f84a
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
+- label: RadixArk DaisyRose 27B none (OpenRouter via DeepInfra)
+  inspect_model: openrouter/radixark/daisyrose-27b
+  provider_model: radixark/daisyrose-27b
+  model_entry_id: manual-20261130-openrouter-daisyrose-27b-none
+  model_setting_key: openrouter-radixark-daisyrose-27b:73cfd0dc14db94a4
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: RadixArk DaisyRose 27B low (OpenRouter via DeepInfra)
+  inspect_model: openrouter/radixark/daisyrose-27b
+  provider_model: radixark/daisyrose-27b
+  model_entry_id: manual-20261130-openrouter-daisyrose-27b-low
+  model_setting_key: openrouter-radixark-daisyrose-27b:896be3419c1c54b9
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: RadixArk DaisyRose 27B medium (OpenRouter via DeepInfra)
+  inspect_model: openrouter/radixark/daisyrose-27b
+  provider_model: radixark/daisyrose-27b
+  model_entry_id: manual-20261130-openrouter-daisyrose-27b-medium
+  model_setting_key: openrouter-radixark-daisyrose-27b:2bd40688111d1321
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: RadixArk DaisyRose 27B xhigh (OpenRouter via DeepInfra)
+  inspect_model: openrouter/radixark/daisyrose-27b
+  provider_model: radixark/daisyrose-27b
+  model_entry_id: manual-20261130-openrouter-daisyrose-27b-xhigh
+  model_setting_key: openrouter-radixark-daisyrose-27b:56a3f84a1dcb21eb
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
+- label: Reflection Beam 1.0 low (OpenRouter via Nebius)
+  inspect_model: openrouter/reflection/beam-1.0-501b-a23b
+  provider_model: reflection/beam-1.0-501b-a23b
+  model_entry_id: manual-20261130-openrouter-beam-1-0-501b-a23b-low
+  model_setting_key: openrouter-reflection-beam-1-0-501b-a23b:56d761d750f71158
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Reflection Beam 1.0 medium (OpenRouter via Nebius)
+  inspect_model: openrouter/reflection/beam-1.0-501b-a23b
+  provider_model: reflection/beam-1.0-501b-a23b
+  model_entry_id: manual-20261130-openrouter-beam-1-0-501b-a23b-medium
+  model_setting_key: openrouter-reflection-beam-1-0-501b-a23b:a086e9a4496160d9
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: Reflection Beam 1.0 high (OpenRouter via Nebius)
+  inspect_model: openrouter/reflection/beam-1.0-501b-a23b
+  provider_model: reflection/beam-1.0-501b-a23b
+  model_entry_id: manual-20261130-openrouter-beam-1-0-501b-a23b-high
+  model_setting_key: openrouter-reflection-beam-1-0-501b-a23b:219b778b8bf3a7da
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Reflection Beam 1.0 xhigh (OpenRouter via Nebius)
+  inspect_model: openrouter/reflection/beam-1.0-501b-a23b
+  provider_model: reflection/beam-1.0-501b-a23b
+  model_entry_id: manual-20261130-openrouter-beam-1-0-501b-a23b-xhigh
+  model_setting_key: openrouter-reflection-beam-1-0-501b-a23b:6bddc616698aed17
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
+- label: Reflection Beam 1.0 max (OpenRouter via Nebius)
+  inspect_model: openrouter/reflection/beam-1.0-501b-a23b
+  provider_model: reflection/beam-1.0-501b-a23b
+  model_entry_id: manual-20261130-openrouter-beam-1-0-501b-a23b-max
+  model_setting_key: openrouter-reflection-beam-1-0-501b-a23b:988d3d1a45f25808
+  profile: v0_2_public_aggregate
+  reasoning_effort: max
 - label: Reka Edge
   inspect_model: openrouter/rekaai/reka-edge
   provider_model: rekaai/reka-edge
@@ -3845,6 +4615,20 @@ release_panel:
   model_setting_key: openrouter-rekaai-reka-edge:992ee2edc846d7b3
   profile: v0_2_public_aggregate
   reasoning_effort: Default
+- label: Ricursive Ripple 65B Preview none (OpenRouter via PrimeIntellect)
+  inspect_model: openrouter/ricursiveai/ripple-65b-preview
+  provider_model: ricursiveai/ripple-65b-preview
+  model_entry_id: manual-20261130-openrouter-ripple-65b-preview-none
+  model_setting_key: openrouter-ricursiveai-ripple-65b-preview:8a2ef333f81b3ff9
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: Ricursive Ripple 65B Preview enabled (OpenRouter via PrimeIntellect)
+  inspect_model: openrouter/ricursiveai/ripple-65b-preview
+  provider_model: ricursiveai/ripple-65b-preview
+  model_entry_id: manual-20261130-openrouter-ripple-65b-preview-enabled
+  model_setting_key: openrouter-ricursiveai-ripple-65b-preview:ef1df0a89801726d
+  profile: v0_2_public_aggregate
+  reasoning_effort: enabled
 - label: 'Sakana: Fugu Max'
   inspect_model: openrouter/sakana/fugu-max
   provider_model: sakana/fugu-max
@@ -3957,6 +4741,27 @@ release_panel:
   model_setting_key: openrouter-stepfun-step-3-7-flash:74b0538b9fd510d2
   profile: v0_2_public_aggregate
   reasoning_effort: high
+- label: StepFun Step 5 Preview low (OpenRouter via Featherless)
+  inspect_model: openrouter/stepfun/step-5-preview
+  provider_model: stepfun/step-5-preview
+  model_entry_id: manual-20261130-openrouter-step-5-preview-low
+  model_setting_key: openrouter-stepfun-step-5-preview:fb954cabbfa1d183
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: StepFun Step 5 Preview medium (OpenRouter via Featherless)
+  inspect_model: openrouter/stepfun/step-5-preview
+  provider_model: stepfun/step-5-preview
+  model_entry_id: manual-20261130-openrouter-step-5-preview-medium
+  model_setting_key: openrouter-stepfun-step-5-preview:52ccf98bb4ed808c
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: StepFun Step 5 Preview high (OpenRouter via Featherless)
+  inspect_model: openrouter/stepfun/step-5-preview
+  provider_model: stepfun/step-5-preview
+  model_entry_id: manual-20261130-openrouter-step-5-preview-high
+  model_setting_key: openrouter-stepfun-step-5-preview:9acbb55b55c32dab
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
 - label: 'Tencent: Hunyuan A13B Instruct'
   inspect_model: openrouter/tencent/hunyuan-a13b-instruct
   provider_model: tencent/hunyuan-a13b-instruct
@@ -3985,6 +4790,41 @@ release_panel:
   model_setting_key: openrouter-tencent-hy3-free:9e0e48f9d143f8d7
   profile: v0_2_public_aggregate
   reasoning_effort: high
+- label: Tencent Hy4 none (OpenRouter via Tencent)
+  inspect_model: openrouter/tencent/hy4
+  provider_model: tencent/hy4
+  model_entry_id: manual-20261130-openrouter-hy4-none
+  model_setting_key: openrouter-tencent-hy4:8df2dfa39ac179ea
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: Tencent Hy4 low (OpenRouter via Tencent)
+  inspect_model: openrouter/tencent/hy4
+  provider_model: tencent/hy4
+  model_entry_id: manual-20261130-openrouter-hy4-low
+  model_setting_key: openrouter-tencent-hy4:c2ac0312ab73f40b
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Tencent Hy4 high (OpenRouter via Tencent)
+  inspect_model: openrouter/tencent/hy4
+  provider_model: tencent/hy4
+  model_entry_id: manual-20261130-openrouter-hy4-high
+  model_setting_key: openrouter-tencent-hy4:8b8a903ef6fd3d52
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Tencent Hy4 Flash none (OpenRouter via Tencent)
+  inspect_model: openrouter/tencent/hy4-flash
+  provider_model: tencent/hy4-flash
+  model_entry_id: manual-20261130-openrouter-hy4-flash-none
+  model_setting_key: openrouter-tencent-hy4-flash:418b7bdae3876d4a
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: Tencent Hy4 Flash default (OpenRouter via Tencent)
+  inspect_model: openrouter/tencent/hy4-flash
+  provider_model: tencent/hy4-flash
+  model_entry_id: manual-20261130-openrouter-hy4-flash-default
+  model_setting_key: openrouter-tencent-hy4-flash:723ce05186076549
+  profile: v0_2_public_aggregate
+  reasoning_effort: Default
 - label: 'Tencent: Hy4 Preview none (reasoning disabled)'
   inspect_model: openrouter/tencent/hy4-preview
   provider_model: tencent/hy4-preview
@@ -4055,6 +4895,90 @@ release_panel:
   model_setting_key: tinker-thinkingmachines-inkling:c4bac330e2066196
   profile: v0_2_public_aggregate
   reasoning_effort: xhigh
+- label: Thinking Machines Inkling 2 Mini minimal
+  inspect_model: tinker-native/thinkingmachines/Inkling-2-Mini
+  provider_model: thinkingmachines/Inkling-2-Mini
+  model_entry_id: manual-20261129-thinkingmachines-inkling-2-mini-minimal
+  model_setting_key: tinker-native-thinkingmachines-inkling-2-mini:8b7560251483316c
+  profile: v0_2_public_aggregate
+  reasoning_effort: minimal
+- label: Thinking Machines Inkling 2 Mini none
+  inspect_model: tinker-native/thinkingmachines/Inkling-2-Mini
+  provider_model: thinkingmachines/Inkling-2-Mini
+  model_entry_id: manual-20261129-thinkingmachines-inkling-2-mini-none
+  model_setting_key: tinker-native-thinkingmachines-inkling-2-mini:79b1c10da90c1fd8
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: Thinking Machines Inkling 2 Mini low
+  inspect_model: tinker-native/thinkingmachines/Inkling-2-Mini
+  provider_model: thinkingmachines/Inkling-2-Mini
+  model_entry_id: manual-20261129-thinkingmachines-inkling-2-mini-low
+  model_setting_key: tinker-native-thinkingmachines-inkling-2-mini:4637066ebac1cbe9
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Thinking Machines Inkling 2 Mini medium
+  inspect_model: tinker-native/thinkingmachines/Inkling-2-Mini
+  provider_model: thinkingmachines/Inkling-2-Mini
+  model_entry_id: manual-20261129-thinkingmachines-inkling-2-mini-medium
+  model_setting_key: tinker-native-thinkingmachines-inkling-2-mini:0204da42eb3fb1b2
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: Thinking Machines Inkling 2 Mini high
+  inspect_model: tinker-native/thinkingmachines/Inkling-2-Mini
+  provider_model: thinkingmachines/Inkling-2-Mini
+  model_entry_id: manual-20261129-thinkingmachines-inkling-2-mini-high
+  model_setting_key: tinker-native-thinkingmachines-inkling-2-mini:5a6644ba81de7f9a
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Thinking Machines Inkling 2 Mini xhigh
+  inspect_model: tinker-native/thinkingmachines/Inkling-2-Mini
+  provider_model: thinkingmachines/Inkling-2-Mini
+  model_entry_id: manual-20261129-thinkingmachines-inkling-2-mini-xhigh
+  model_setting_key: tinker-native-thinkingmachines-inkling-2-mini:6d8ffff3dd34ebcb
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
+- label: Thinking Machines Inkling 2 Small minimal
+  inspect_model: tinker-native/thinkingmachines/Inkling-2-Small
+  provider_model: thinkingmachines/Inkling-2-Small
+  model_entry_id: manual-20261129-thinkingmachines-inkling-2-small-minimal
+  model_setting_key: tinker-native-thinkingmachines-inkling-2-small:b7a3b51cf5e092c7
+  profile: v0_2_public_aggregate
+  reasoning_effort: minimal
+- label: Thinking Machines Inkling 2 Small none
+  inspect_model: tinker-native/thinkingmachines/Inkling-2-Small
+  provider_model: thinkingmachines/Inkling-2-Small
+  model_entry_id: manual-20261129-thinkingmachines-inkling-2-small-none
+  model_setting_key: tinker-native-thinkingmachines-inkling-2-small:8b75fe51a074a177
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: Thinking Machines Inkling 2 Small low
+  inspect_model: tinker-native/thinkingmachines/Inkling-2-Small
+  provider_model: thinkingmachines/Inkling-2-Small
+  model_entry_id: manual-20261129-thinkingmachines-inkling-2-small-low
+  model_setting_key: tinker-native-thinkingmachines-inkling-2-small:67d8fc8a5fc0ebf8
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Thinking Machines Inkling 2 Small medium
+  inspect_model: tinker-native/thinkingmachines/Inkling-2-Small
+  provider_model: thinkingmachines/Inkling-2-Small
+  model_entry_id: manual-20261129-thinkingmachines-inkling-2-small-medium
+  model_setting_key: tinker-native-thinkingmachines-inkling-2-small:61523fc76476eb0a
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: Thinking Machines Inkling 2 Small high
+  inspect_model: tinker-native/thinkingmachines/Inkling-2-Small
+  provider_model: thinkingmachines/Inkling-2-Small
+  model_entry_id: manual-20261129-thinkingmachines-inkling-2-small-high
+  model_setting_key: tinker-native-thinkingmachines-inkling-2-small:d710d8857a419b2a
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Thinking Machines Inkling 2 Small xhigh
+  inspect_model: tinker-native/thinkingmachines/Inkling-2-Small
+  provider_model: thinkingmachines/Inkling-2-Small
+  model_entry_id: manual-20261129-thinkingmachines-inkling-2-small-xhigh
+  model_setting_key: tinker-native-thinkingmachines-inkling-2-small:5fa9605b52354f52
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
 - label: Thinking Machines Inkling-Small minimal
   inspect_model: tinker-native/thinkingmachines/Inkling-Small
   provider_model: thinkingmachines/Inkling-Small
@@ -4097,6 +5021,55 @@ release_panel:
   model_setting_key: tinker-native-thinkingmachines-inkling-small:ee1b894dd6d7786b
   profile: v0_2_public_aggregate
   reasoning_effort: xhigh
+- label: Upstage Solar Mini 4.5 minimal (OpenRouter via Upstage)
+  inspect_model: openrouter/upstage/solar-mini-4-5
+  provider_model: upstage/solar-mini-4-5
+  model_entry_id: manual-20261130-openrouter-solar-mini-4-5-minimal
+  model_setting_key: openrouter-upstage-solar-mini-4-5:9b776e99594a06d6
+  profile: v0_2_public_aggregate
+  reasoning_effort: minimal
+- label: Upstage Solar Mini 4.5 none (OpenRouter via Upstage)
+  inspect_model: openrouter/upstage/solar-mini-4-5
+  provider_model: upstage/solar-mini-4-5
+  model_entry_id: manual-20261130-openrouter-solar-mini-4-5-none
+  model_setting_key: openrouter-upstage-solar-mini-4-5:e6904c80f1f376ff
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: Upstage Solar Mini 4.5 low (OpenRouter via Upstage)
+  inspect_model: openrouter/upstage/solar-mini-4-5
+  provider_model: upstage/solar-mini-4-5
+  model_entry_id: manual-20261130-openrouter-solar-mini-4-5-low
+  model_setting_key: openrouter-upstage-solar-mini-4-5:c1e9de1ce92a29cb
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: Upstage Solar Mini 4.5 medium (OpenRouter via Upstage)
+  inspect_model: openrouter/upstage/solar-mini-4-5
+  provider_model: upstage/solar-mini-4-5
+  model_entry_id: manual-20261130-openrouter-solar-mini-4-5-medium
+  model_setting_key: openrouter-upstage-solar-mini-4-5:2fe73a3e0a980168
+  profile: v0_2_public_aggregate
+  reasoning_effort: medium
+- label: Upstage Solar Mini 4.5 high (OpenRouter via Upstage)
+  inspect_model: openrouter/upstage/solar-mini-4-5
+  provider_model: upstage/solar-mini-4-5
+  model_entry_id: manual-20261130-openrouter-solar-mini-4-5-high
+  model_setting_key: openrouter-upstage-solar-mini-4-5:07d26036c0d526e2
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: Upstage Solar Mini 4.5 xhigh (OpenRouter via Upstage)
+  inspect_model: openrouter/upstage/solar-mini-4-5
+  provider_model: upstage/solar-mini-4-5
+  model_entry_id: manual-20261130-openrouter-solar-mini-4-5-xhigh
+  model_setting_key: openrouter-upstage-solar-mini-4-5:83b532e7e160a988
+  profile: v0_2_public_aggregate
+  reasoning_effort: xhigh
+- label: Upstage Solar Mini 4.5 max (OpenRouter via Upstage)
+  inspect_model: openrouter/upstage/solar-mini-4-5
+  provider_model: upstage/solar-mini-4-5
+  model_entry_id: manual-20261130-openrouter-solar-mini-4-5-max
+  model_setting_key: openrouter-upstage-solar-mini-4-5:a2a3cbc88b8ebdcf
+  profile: v0_2_public_aggregate
+  reasoning_effort: max
 - label: 'Upstage: Solar Pro 3'
   inspect_model: openrouter/upstage/solar-pro-3
   provider_model: upstage/solar-pro-3
@@ -4384,6 +5357,20 @@ release_panel:
   model_setting_key: openrouter-xiaomi-mimo-v2-6-flash:f3095f102e579601
   profile: v0_2_public_aggregate
   reasoning_effort: Default
+- label: Xiaomi MiMo V2.6 Flash MOPD none (OpenRouter via Featherless)
+  inspect_model: openrouter/xiaomi/mimo-v2.6-flash-mopd
+  provider_model: xiaomi/mimo-v2.6-flash-mopd
+  model_entry_id: manual-20261130-openrouter-mimo-v2-6-flash-mopd-none
+  model_setting_key: openrouter-xiaomi-mimo-v2-6-flash-mopd:f772929df9a2b5a5
+  profile: v0_2_public_aggregate
+  reasoning_effort: none
+- label: Xiaomi MiMo V2.6 Flash MOPD default (OpenRouter via Featherless)
+  inspect_model: openrouter/xiaomi/mimo-v2.6-flash-mopd
+  provider_model: xiaomi/mimo-v2.6-flash-mopd
+  model_entry_id: manual-20261130-openrouter-mimo-v2-6-flash-mopd-default
+  model_setting_key: openrouter-xiaomi-mimo-v2-6-flash-mopd:9cdf22a1c7ed9137
+  profile: v0_2_public_aggregate
+  reasoning_effort: Default
 - label: 'Xiaomi: MiMo-V2.6-Pro none (reasoning disabled)'
   inspect_model: openrouter/xiaomi/mimo-v2.6-pro
   provider_model: xiaomi/mimo-v2.6-pro
@@ -4524,6 +5511,27 @@ release_panel:
   model_setting_key: openrouter-z-ai-glm-5-1:ad3637f1d29ec6ac
   profile: v0_2_public_aggregate
   reasoning_effort: Default
+- label: GLM-5.3-FlashX-Legal low (OpenRouter via Z.AI)
+  inspect_model: openrouter/z-ai/glm-5.3-flashx-legal
+  provider_model: z-ai/glm-5.3-flashx-legal
+  model_entry_id: manual-20261130-openrouter-glm-5-3-flashx-legal-low
+  model_setting_key: openrouter-z-ai-glm-5-3-flashx-legal:7cc10c13528b7924
+  profile: v0_2_public_aggregate
+  reasoning_effort: low
+- label: GLM-5.3-FlashX-Legal high (OpenRouter via Z.AI)
+  inspect_model: openrouter/z-ai/glm-5.3-flashx-legal
+  provider_model: z-ai/glm-5.3-flashx-legal
+  model_entry_id: manual-20261130-openrouter-glm-5-3-flashx-legal-high
+  model_setting_key: openrouter-z-ai-glm-5-3-flashx-legal:dbf7c5cc95f8b68f
+  profile: v0_2_public_aggregate
+  reasoning_effort: high
+- label: GLM-5.3-FlashX-Legal max (OpenRouter via Z.AI)
+  inspect_model: openrouter/z-ai/glm-5.3-flashx-legal
+  provider_model: z-ai/glm-5.3-flashx-legal
+  model_entry_id: manual-20261130-openrouter-glm-5-3-flashx-legal-max
+  model_setting_key: openrouter-z-ai-glm-5-3-flashx-legal:d7d1be6db41ab419
+  profile: v0_2_public_aggregate
+  reasoning_effort: max
 - label: 'Z.ai: GLM 5.3 Prime low'
   inspect_model: openrouter/z-ai/glm-5.3-prime
   provider_model: z-ai/glm-5.3-prime

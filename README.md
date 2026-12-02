@@ -17,11 +17,11 @@ attempt-level outcomes.
 ## Snapshot
 
 - Private held-out items: 144
-- Model/config rows: 649
-- Complete rows: 649
-- Attempt rows: 280368
-- Scored attempts: 280368
-- Estimated cost: $270.77
+- Model/config rows: 793
+- Complete rows: 793
+- Attempt rows: 342576
+- Scored attempts: 342576
+- Estimated cost: $312.96
 
 ## Included Files
 
