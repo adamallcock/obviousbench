@@ -14,6 +14,9 @@ dependencies = [
   "google-genai>=1.53,<2",
   # Inspect 0.3.259 and OpenAI 3.1 migrate the compatible-provider stack to HTTPX2.
   "inspect-ai>=0.3.259,<0.3.260",
+  # Inspect 0.3.259 imports acp.helpers, which agent-client-protocol 1.x
+  # removed; an unpinned install has broken CI since 2026-11-29.
+  "agent-client-protocol>=0.12,<1",
   "openai>=3.1,<4",
   # ObviousBench's Cohere and Bedrock providers use legacy HTTPX directly.
   "httpx>=0.28,<1",
