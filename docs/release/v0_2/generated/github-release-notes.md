@@ -39,14 +39,14 @@ the top end.
 | Metric | Value |
 |---|---|
 | Private held-out items | 144 |
-| Measured model/config rows | 643 |
-| Headline model/config rows | 635 |
+| Measured model/config rows | 793 |
+| Headline model/config rows | 785 |
 | Diagnostic duplicate rows excluded from headline tables | 7 |
-| Included headline rows | 635 |
-| Attempt rows | 277776 |
-| Scored attempts | 277776 |
-| Estimated measured cost | $270.66 |
-| Estimated headline cost | $261.20 |
+| Included headline rows | 785 |
+| Attempt rows | 342576 |
+| Scored attempts | 342576 |
+| Estimated measured cost | $312.96 |
+| Estimated headline cost | $303.49 |
 
 Rows affected by provider unavailability or route-level blank-output
 failures are excluded from headline comparisons rather than treated

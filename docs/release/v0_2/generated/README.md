@@ -26,14 +26,14 @@ outputs, item-level private outcomes, and private review HTML.
 | Field | Value |
 |---|---|
 | Private items | 144 |
-| Measured model/config rows | 643 |
-| Headline model/config rows | 635 |
+| Measured model/config rows | 793 |
+| Headline model/config rows | 785 |
 | Diagnostic duplicates excluded from headline rows | 7 |
-| Complete headline rows | 635 |
-| Attempts | 277776 |
-| Scored attempts | 277776 |
-| Estimated cost | $270.66 |
-| Headline cost | $261.20 |
+| Complete headline rows | 785 |
+| Attempts | 342576 |
+| Scored attempts | 342576 |
+| Estimated cost | $312.96 |
+| Headline cost | $303.49 |
 | Primary metric | non-strict answer pass^3 |
 
 ## Generated Files
