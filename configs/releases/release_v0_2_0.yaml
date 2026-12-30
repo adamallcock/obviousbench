@@ -2,7 +2,7 @@
 release:
   id: obviousbench-v0.2.0-provider-expansion
   version: 0.2.0
-  date: '2026-07-25'
+  date: '2026-12-30'
   status: local-publication-prep
   publication_intent: non_arxiv_public_release
 generated:
@@ -18,15 +18,30 @@ public_links:
   launch_site: https://obviousbench.com
   repository: https://github.com/adamallcock/obviousbench
 snapshot:
-  name: v0.2 aggregate provider expansion; Ling 3.0 Flash, Celeris-1, and Claude Opus 5 (2026-07-25)
+  name: ObviousBench v0.2 aggregate results (2026-12-30)
   summary_csv: reports/v0_2/aggregate/summary.csv
   report_markdown: reports/v0_2/aggregate/report.md
-  attempt_count: 189216
-  scored_attempt_count: 189216
-  model_setting_count: 438
-  complete_model_setting_count: 438
+  attempt_count: 378432
+  scored_attempt_count: 378432
+  model_setting_count: 876
+  complete_model_setting_count: 876
   private_item_count: 144
-  estimated_cost_usd: 209.0152249022
+  estimated_cost_usd: 324.58323272455
   provider_error_attempt_count: 0
-  manual_adjusted_attempt_count: 99
+  manual_adjusted_attempt_count: 0
   primary_metric_label: non-strict answer pass^3
+claim_limits:
+  summary: ObviousBench v0.2 measures 876 model configurations on 144 private items with three
+    attempts per item. Top models saturate or near-saturate the set, while smaller, non-thinking,
+    and lower-test-time-compute rows expose obvious-mistake risk.
+  caveats:
+  - LongCat 2.6 Flash Preview has an estimated cost of $0.049 per million uncached input or
+    output tokens. At the December 30, 2026 pack price of $4.90 for 50 million units, each token
+    consumes half a unit. The estimate assumes full use within 30 days. Cache hits are free.
+    Reasoning tokens are included in output. The API supplied no per-call USD charge.
+  - Ling 3.2 Air retains the answers returned by Featherless FP8 through OpenRouter. With thinking
+    enabled, six answers matched the reasoning field exactly. Three earned answer credit and
+    none passed strict scoring.
+  - Muse Glimmer 1.5 uses DeepInfra FP4 via OpenRouter at four effort settings. SubQ Savant
+    1.5 includes the three native levels Low, High and Max. The rolling Solar Mini 4.5 handle
+    was measured again in December. Its new serving date does not establish a change in weights.

@@ -1,6 +1,6 @@
 ---
 title: Public Release Surface
-date: 2026-07-25
+date: 2026-12-30
 type: reference
 status: current
 ---
@@ -28,6 +28,15 @@ The public repository includes:
 - Public-safe aggregate v0.2 result files under `reports/v0_2/aggregate/`.
 - Generated public release notes and metadata under `docs/release/v0_2/generated/`.
 - Public reference docs, license files, citation metadata, and archive metadata.
+
+## Interpreting the December 30, 2026 counts
+
+The [interactive leaderboard](https://obviousbench.com/#explorer-table)
+shows 870 of the 876 measured settings. It omits six diagnostic rows.
+The release notes use a narrower headline count of 868. They also omit
+MiniMax 01 and GPT-3.5 Turbo Instruct. All 83 December additions appear
+in both views. The chart includes 36 historical price comparisons that
+reuse existing results and do not compete for the cost frontier.
 
 ## Excluded
 
@@ -65,7 +74,7 @@ uv run --extra dev python scripts/release/check_repo_hygiene.py
 | Area | Public decision |
 | --- | --- |
 | Aggregate curve artifacts | Removed `answer_pass3_cost_curve.*` and `effort_curve.*`; the release keeps `summary.csv` and `report.md` as the aggregate evidence. |
-| Aggregate report provenance | `reports/v0_2/aggregate/report.md` is the v0.2 public aggregate summary updated 2026-07-25. |
+| Aggregate report provenance | `reports/v0_2/aggregate/report.md` and the accompanying CSV use the snapshot in `configs/releases/release_v0_2_0.yaml`. The report includes pricing and scoring notes. |
 | Manual adjustments | Reported only as aggregate adjustment counts; private source rows and raw completions stay out of the public repo. |
 | Provider credentials | Credentialed provider smokes/probes remain in the internal lane; public adapter tests are unit-level only. |
 | Paper V1 cost helper | Retired from the public surface; old paper dry-run cost helpers are not part of the v0.2 source release. |
