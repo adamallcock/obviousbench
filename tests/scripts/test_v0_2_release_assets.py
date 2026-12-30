@@ -148,3 +148,31 @@ def test_build_v0_2_release_assets_writes_public_safe_surfaces(tmp_path: Path) -
     assert evidence["summary"]["manual_adjusted_attempts"] == 3
     assert evidence["summary"]["blank_provider_fault_attempts"] == 3
     assert evidence["top_saturated_rows"][0]["provider_model"] == "openai/gpt-test"
+
+
+def test_public_release_configuration_matches_published_aggregates() -> None:
+    root = Path(__file__).resolve().parents[2]
+    config = yaml.safe_load((root / "configs/releases/release_v0_2_0.yaml").read_text())
+    snapshot = config["snapshot"]
+    with (root / snapshot["summary_csv"]).open(newline="", encoding="utf-8") as handle:
+        rows = list(csv.DictReader(handle))
+    complete = [row for row in rows if row["complete_for_pass3"].lower() == "true"]
+    assert snapshot["model_setting_count"] == len(rows)
+    assert snapshot["complete_model_setting_count"] == len(complete)
+    assert snapshot["attempt_count"] == sum(int(row["attempt_rows"]) for row in rows)
+    assert snapshot["scored_attempt_count"] == sum(int(row["valid_attempts"]) for row in rows)
+    assert snapshot["provider_error_attempt_count"] == sum(
+        int(row["provider_errors"]) for row in rows
+    )
+    assert snapshot["manual_adjusted_attempt_count"] == sum(
+        int(row["manual_adjusted_attempts"]) for row in rows
+    )
+    assert {int(row["items"]) for row in rows} == {snapshot["private_item_count"]}
+    actual = sum(float(row["estimated_cost_usd"]) for row in rows)
+    assert abs(actual - snapshot["estimated_cost_usd"]) < 1e-8
+    panel = yaml.safe_load((root / "configs/model_panels/models_v0_2_public.yaml").read_text())
+    assert sorted(row["model_entry_id"] for row in rows) == sorted(
+        entry["model_entry_id"] for entry in panel["release_panel"]
+    )
+    report = (root / snapshot["report_markdown"]).read_text()
+    assert f"date: {config['release']['date']}" in report

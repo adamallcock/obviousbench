@@ -4,7 +4,7 @@
 
 - Source config: `configs/releases/release_v0_2_0.yaml`
 - Generator: `uv run --extra dev python scripts/release/build_v0_2_release_assets.py --config configs/releases/release_v0_2_0.yaml`
-- Release date: `2026-08-13`
+- Release date: `2026-12-30`
 - Status: `local-publication-prep`
 - Public/private boundary: excludes private held-out prompts, raw outputs,
   item-level private outcomes, private review HTML, and attempt-level outcomes.
@@ -39,14 +39,14 @@ the top end.
 | Metric | Value |
 |---|---|
 | Private held-out items | 144 |
-| Measured model/config rows | 793 |
-| Headline model/config rows | 785 |
+| Measured model/config rows | 876 |
+| Headline model/config rows | 868 |
 | Diagnostic duplicate rows excluded from headline tables | 7 |
-| Included headline rows | 785 |
-| Attempt rows | 342576 |
-| Scored attempts | 342576 |
-| Estimated measured cost | $312.96 |
-| Estimated headline cost | $303.49 |
+| Included headline rows | 868 |
+| Attempt rows | 378432 |
+| Scored attempts | 378432 |
+| Estimated measured cost | $324.58 |
+| Estimated headline cost | $315.12 |
 
 Rows affected by provider unavailability or route-level blank-output
 failures are excluded from headline comparisons rather than treated

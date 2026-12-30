@@ -1,14 +1,15 @@
 ---
-title: ObviousBench v0.2.0 Public-Local Release Bundle
-date: 2026-08-13
+title: ObviousBench v0.2.0 aggregate results
+date: 2026-12-30
 type: release-bundle
 status: local-prep
 ---
 
-# ObviousBench v0.2.0 Public-Local Release Bundle
+# ObviousBench v0.2.0 aggregate results
 
-This bundle is allowlisted for public review but has not been published.
-It contains public examples plus the aggregate v0.2 summary CSV and report.
+Explore the [leaderboard](https://obviousbench.com/#explorer-table) and
+[cost frontier](https://obviousbench.com/#frontier). This repository includes
+public examples and the aggregate v0.2 summary CSV and report.
 
 It intentionally excludes private held-out prompts, raw logs, raw model
 outputs, private review HTML, private item-level outcomes, and private
@@ -17,11 +18,17 @@ attempt-level outcomes.
 ## Snapshot
 
 - Private held-out items: 144
-- Model/config rows: 793
-- Complete rows: 793
-- Attempt rows: 342576
-- Scored attempts: 342576
-- Estimated cost: $312.96
+- Model/config rows: 876
+- Complete rows: 876
+- Attempt rows: 378432
+- Scored attempts: 378432
+- Estimated cost: $324.58
+
+## Pricing and scoring notes
+
+- LongCat 2.6 Flash Preview has an estimated cost of $0.049 per million uncached input or output tokens. At the December 30, 2026 pack price of $4.90 for 50 million units, each token consumes half a unit. The estimate assumes full use within 30 days. Cache hits are free. Reasoning tokens are included in output. The API supplied no per-call USD charge.
+- Ling 3.2 Air retains the answers returned by Featherless FP8 through OpenRouter. With thinking enabled, six answers matched the reasoning field exactly. Three earned answer credit and none passed strict scoring.
+- Muse Glimmer 1.5 uses DeepInfra FP4 via OpenRouter at four effort settings. SubQ Savant 1.5 includes the three native levels Low, High and Max. The rolling Solar Mini 4.5 handle was measured again in December. Its new serving date does not establish a change in weights.
 
 ## Included Files
 

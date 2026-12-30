@@ -1,6 +1,6 @@
 ---
 title: ObviousBench v0.2.0 Local Release Surfaces
-date: 2026-08-13
+date: 2026-12-30
 type: release
 status: local-prep
 ---
@@ -9,7 +9,7 @@ status: local-prep
 
 - Source config: `configs/releases/release_v0_2_0.yaml`
 - Generator: `uv run --extra dev python scripts/release/build_v0_2_release_assets.py --config configs/releases/release_v0_2_0.yaml`
-- Release date: `2026-08-13`
+- Release date: `2026-12-30`
 - Status: `local-publication-prep`
 - Public/private boundary: excludes private held-out prompts, raw outputs,
   item-level private outcomes, private review HTML, and attempt-level outcomes.
@@ -26,14 +26,14 @@ outputs, item-level private outcomes, and private review HTML.
 | Field | Value |
 |---|---|
 | Private items | 144 |
-| Measured model/config rows | 793 |
-| Headline model/config rows | 785 |
+| Measured model/config rows | 876 |
+| Headline model/config rows | 868 |
 | Diagnostic duplicates excluded from headline rows | 7 |
-| Complete headline rows | 785 |
-| Attempts | 342576 |
-| Scored attempts | 342576 |
-| Estimated cost | $312.96 |
-| Headline cost | $303.49 |
+| Complete headline rows | 868 |
+| Attempts | 378432 |
+| Scored attempts | 378432 |
+| Estimated cost | $324.58 |
+| Headline cost | $315.12 |
 | Primary metric | non-strict answer pass^3 |
 
 ## Generated Files
